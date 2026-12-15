@@ -1,0 +1,37 @@
+limit_band,segment,frequency,clients,defaults
+100k to <200k,Earlier flag only,1,661,166
+100k to <200k,Earlier flag only,2,255,81
+100k to <200k,Earlier flag only,3,134,52
+100k to <200k,Earlier flag only,4+,146,62
+100k to <200k,No flags,0,5445,657
+100k to <200k,September flag,1,150,85
+100k to <200k,September flag,2,128,83
+100k to <200k,September flag,3,91,62
+100k to <200k,September flag,4+,390,289
+200k to <300k,Earlier flag only,1,448,91
+200k to <300k,Earlier flag only,2,132,39
+200k to <300k,Earlier flag only,3,73,22
+200k to <300k,Earlier flag only,4+,58,32
+200k to <300k,No flags,0,4978,564
+200k to <300k,September flag,1,109,61
+200k to <300k,September flag,2,45,26
+200k to <300k,September flag,3,47,39
+200k to <300k,September flag,4+,143,113
+300k and up,Earlier flag only,1,269,44
+300k and up,Earlier flag only,2,98,24
+300k and up,Earlier flag only,3,18,6
+300k and up,Earlier flag only,4+,24,13
+300k and up,No flags,0,4529,489
+300k and up,September flag,1,61,42
+300k and up,September flag,2,36,21
+300k and up,September flag,3,24,20
+300k and up,September flag,4+,58,41
+Under 100k,Earlier flag only,1,1413,389
+Under 100k,Earlier flag only,2,607,228
+Under 100k,Earlier flag only,3,418,205
+Under 100k,Earlier flag only,4+,496,249
+Under 100k,No flags,0,6668,1046
+Under 100k,September flag,1,383,248
+Under 100k,September flag,2,266,178
+Under 100k,September flag,3,268,182
+Under 100k,September flag,4+,931,687

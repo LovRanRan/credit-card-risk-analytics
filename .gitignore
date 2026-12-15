@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+data/raw/
+*.log
+*.hyper
+*.twbr
+*.tmp
+.env*
+progress.md
+LEARNINGS.md
+*.bak
+*.pid
+.pytest_cache/
+.ruff_cache/

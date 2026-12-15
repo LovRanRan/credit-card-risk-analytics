@@ -1,0 +1,16 @@
+limit_band,segment,clients,defaults,default_pct,clients_pct,share_of_defaults_pct,lift_vs_portfolio
+100k to <200k,Earlier flag only,1196,361,30.18,16.16,23.49,1.45
+100k to <200k,No flags,5445,657,12.07,73.58,42.75,0.58
+100k to <200k,September flag,759,519,68.38,10.26,33.77,3.29
+200k to <300k,Earlier flag only,711,184,25.88,11.79,18.64,1.58
+200k to <300k,No flags,4978,564,11.33,82.51,57.14,0.69
+200k to <300k,September flag,344,239,69.48,5.70,24.21,4.25
+300k and up,Earlier flag only,409,87,21.27,7.99,12.43,1.55
+300k and up,No flags,4529,489,10.80,88.51,69.86,0.79
+300k and up,September flag,179,124,69.27,3.50,17.71,5.06
+All limits,Earlier flag only,5250,1703,32.44,17.50,25.66,1.47
+All limits,No flags,21620,2756,12.75,72.07,41.53,0.58
+All limits,September flag,3130,2177,69.55,10.43,32.81,3.14
+Under 100k,Earlier flag only,2934,1071,36.50,25.62,31.39,1.22
+Under 100k,No flags,6668,1046,15.69,58.24,30.66,0.53
+Under 100k,September flag,1848,1295,70.08,16.14,37.95,2.35

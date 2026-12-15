@@ -1,0 +1,3 @@
+xlrd==2.0.2
+psycopg[binary]==3.3.10
+tableauhyperapi==0.0.27579
