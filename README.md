@@ -2,9 +2,9 @@
 
 **How much payment history is worth reviewing?** Among 30,000 cardholders in Taiwan, 1,703 people who defaulted the following month had a delay of at least two months in April–August but fell below that threshold in September. A September-only review would miss this group, which accounted for **25.7% of all next-month defaults**.
 
-[Tableau gallery](tableau/README.md) · [Download the packaged workbook](https://raw.githubusercontent.com/LovRanRan/credit-card-risk-analytics/main/tableau/Credit%20Card%20Customer%20and%20Risk%20Analytics.twbx) · [PostgreSQL queries](sql/) · [Metric definitions](docs/methods.md)
+[Interactive dashboard](https://david-zhou.com/#credit-risk) · [Tableau gallery](tableau/README.md) · [Download the packaged workbook](https://raw.githubusercontent.com/LovRanRan/credit-card-risk-analytics/main/tableau/Credit%20Card%20Customer%20and%20Risk%20Analytics.twbx) · [PostgreSQL queries](sql/) · [Metric definitions](docs/methods.md)
 
-[![Lookback comparison. At four months, 24.7% of clients account for 55.5% of next-month defaults.](docs/lookback.png)](tableau/README.md)
+[![Lookback comparison. At four months, 24.7% of clients account for 55.5% of next-month defaults.](docs/lookback.png)](https://david-zhou.com/#credit-risk)
 
 *Static preview drawn from the workbook layout and aggregate counts. The workbook contains three editable dashboards and a shared credit limit selector.*
 
